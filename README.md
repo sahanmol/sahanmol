@@ -1,9 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/studio/hero-dark-mobile.svg" />
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/studio/hero-light-mobile.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/studio/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/studio/hero-light.svg" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="hero-dark-mobile.svg" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="hero-light-mobile.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="hero-light.svg" />
     <img src="assets/studio/hero-dark.svg" alt="Anmol Kumar Sah — full-stack developer and IIT Patna CS Data Analytics student" width="100%" />
   </picture>
 </p>
@@ -27,7 +27,7 @@ I like building full-stack web applications from scratch — clean backend route
 Right now my focus is around **the MERN stack, REST APIs, databases, Data Structures & Algorithms, and applied data analytics**.
 
 <p align="center">
-  <img src="assets/studio/divider.svg" alt="" width="100%" />
+  <img src="divider.svg" alt="" width="100%" />
 </p>
 
 ## the workbench
@@ -86,5 +86,5 @@ If you're building full-stack products, developer tools, or looking for an SDE i
 </p>
 
 <p align="center">
-  <img src="assets/studio/footer.svg" alt="Keep building things that last" width="100%" />
+  <img src="footer.svg" alt="Keep building things that last" width="100%" />
 </p>
