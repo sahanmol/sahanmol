@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anmolsah.me">portfolio</a>
+  <a href="https://www.anmolsah.me">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/sahanmol">github</a>
+  <a href="https://github.com/sahanmol">Github</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sahanmol/">linkedin</a>
+  <a href="https://www.linkedin.com/in/sahanmol/">Linkedin</a>
   &nbsp;·&nbsp;
-  <a href="mailto:anmolsah235@gmail.com">email</a>
+  <a href="mailto:anmolsah235@gmail.com">Email</a>
 </p>
 
 ## A small build log
@@ -80,7 +80,7 @@ If you're building full-stack products, developer tools, or looking for an SDE i
 <p align="center">
   <a href="https://www.anmolsah.me"><strong>anmolsah.me</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sahanmol/">linkedin</a>
+  <a href="https://www.linkedin.com/in/sahanmol/">Linkedin</a>
   &nbsp;·&nbsp;
   <a href="mailto:anmolsah235@gmail.com">anmolsah235@gmail.com</a>
 </p>
