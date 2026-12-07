@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Anmol Kumar Sah — Full-Stack MERN Developer</title>
+  <desc id="desc">Warm cream hero banner with Anmol's AS monogram, bold name typography, skill tags, and an anmol.config.js dark espresso card.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#18110C" fill-opacity="0.1" />
+    </pattern>
+    <clipPath id="as-clip-light">
+      <rect x="0" y="14" width="96" height="60" />
+    </clipPath>
+    <filter id="card-shadow-light">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#18110C" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="360" rx="22" fill="#FAF8F4" />
+  <rect width="1200" height="360" rx="22" fill="url(#dots)" />
+  <rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#E5DFD3" stroke-width="2" />
+
+  <!-- Subtle Geometric Arc Accent -->
+  <circle cx="1120" cy="40" r="180" fill="none" stroke="#D97706" stroke-opacity="0.12" stroke-width="1.5" />
+  <circle cx="1120" cy="40" r="120" fill="none" stroke="#D97706" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Top Left: AS Monogram + Tag -->
+  <g transform="translate(56, 48) scale(0.48)">
+    <circle cx="50" cy="50" r="47" fill="#18110C" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="2.5" />
+    <g transform="translate(15, 19) scale(0.73)">
+      <g clip-path="url(#as-clip-light)">
+        <path d="M36.5 14H46.5L22.5 70H12L36.5 14Z" fill="#FAF8F4" />
+        <path d="M29.5 48.5H58.5V57.2H25.8L29.5 48.5Z" fill="#FAF8F4" />
+        <path d="M41.5 11.2L60.2 59.0C62.2 64.2 64.8 65.1 68.5 65.1C74.4 65.1 78.6 60.8 78.6 54.6C78.6 48.2 74.2 44.6 66.2 40.8C58.8 37.2 55.6 33.8 55.6 28.2C55.6 22.2 60.2 18.9 66.8 18.9C71.6 18.9 75.5 21.0 77.8 24.6" stroke="#FAF8F4" stroke-width="9.8" stroke-linecap="butt" stroke-linejoin="round" fill="none" />
+      </g>
+      <circle cx="77.2" cy="35.0" r="5.2" fill="#F59E0B" />
+    </g>
+  </g>
+
+  <rect x="118" y="57" width="212" height="30" rx="15" fill="#F2EEE6" stroke="#D6CFC3" stroke-width="1" />
+  <text x="134" y="76" fill="#B45309" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.5">IIT PATNA · CS &amp; DA</text>
+
+  <!-- Main Display Name -->
+  <text x="56" y="170" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">
+    <tspan fill="#18110C">Anmol </tspan><tspan fill="#D97706">Kumar Sah</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="56" y="212" fill="#6B5E53" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="500">
+    Full-Stack MERN Developer  ·  B.S. Computer Science (9.21 CGPA)
+  </text>
+
+  <!-- Divider Hairline -->
+  <path d="M56 248h612" stroke="#18110C" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Bottom Tech Pills -->
+  <g font-family="ui-monospace, monospace" font-size="12" font-weight="600">
+    <rect x="56" y="274" width="84" height="32" rx="16" fill="#FFFFFF" stroke="#E5DFD3" />
+    <text x="98" y="294" text-anchor="middle" fill="#18110C">React 19</text>
+
+    <rect x="150" y="274" width="82" height="32" rx="16" fill="#FFFFFF" stroke="#E5DFD3" />
+    <text x="191" y="294" text-anchor="middle" fill="#18110C">Node.js</text>
+
+    <rect x="242" y="274" width="94" height="32" rx="16" fill="#FFFFFF" stroke="#E5DFD3" />
+    <text x="289" y="294" text-anchor="middle" fill="#18110C">Express 5</text>
+
+    <rect x="346" y="274" width="86" height="32" rx="16" fill="#FFFFFF" stroke="#E5DFD3" />
+    <text x="389" y="294" text-anchor="middle" fill="#18110C">MongoDB</text>
+
+    <rect x="442" y="274" width="114" height="32" rx="16" fill="#18110C" />
+    <text x="499" y="294" text-anchor="middle" fill="#F59E0B" font-weight="700">anmolsah.me</text>
+  </g>
+
+  <!-- Right Side: Developer Config Card -->
+  <g filter="url(#card-shadow-light)">
+    <rect x="720" y="46" width="424" height="268" rx="16" fill="#18110C" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1.5" />
+    <path d="M720 84h424" stroke="#FAF8F4" stroke-opacity="0.12" stroke-width="1" />
+    <circle cx="744" cy="65" r="5" fill="#D97706" />
+    <circle cx="762" cy="65" r="5" fill="#F59E0B" />
+    <circle cx="780" cy="65" r="5" fill="#FAF8F4" fill-opacity="0.45" />
+    <text x="1122" y="69" text-anchor="end" fill="#A09487" font-family="ui-monospace, monospace" font-size="12">anmol.config.js</text>
+
+    <g font-family="ui-monospace, monospace" font-size="14">
+      <text x="744" y="118">
+        <tspan fill="#F59E0B">const </tspan><tspan fill="#FAF8F4">anmol</tspan><tspan fill="#8B7E74"> = {</tspan>
+      </text>
+      <text x="744" y="148">
+        <tspan fill="#D2C9BC">  role: </tspan><tspan fill="#FDE68A">&quot;Full-Stack Developer&quot;</tspan><tspan fill="#8B7E74">,</tspan>
+      </text>
+      <text x="744" y="178">
+        <tspan fill="#D2C9BC">  school: </tspan><tspan fill="#FDE68A">&quot;IIT Patna &apos;29&quot;</tspan><tspan fill="#8B7E74">,</tspan>
+      </text>
+      <text x="744" y="208">
+        <tspan fill="#D2C9BC">  cgpa: </tspan><tspan fill="#F59E0B">9.21</tspan><tspan fill="#8B7E74">,</tspan>
+      </text>
+      <text x="744" y="238">
+        <tspan fill="#D2C9BC">  stack: [</tspan><tspan fill="#FAF8F4">&quot;React&quot;</tspan><tspan fill="#8B7E74">, </tspan><tspan fill="#FAF8F4">&quot;Node&quot;</tspan><tspan fill="#8B7E74">, </tspan><tspan fill="#FAF8F4">&quot;Mongo&quot;</tspan><tspan fill="#D2C9BC">]</tspan><tspan fill="#8B7E74">,</tspan>
+      </text>
+      <text x="744" y="268">
+        <tspan fill="#D2C9BC">  city: </tspan><tspan fill="#FDE68A">&quot;Patna, India&quot;</tspan>
+      </text>
+      <text x="744" y="294" fill="#8B7E74">};</text>
+    </g>
+  </g>
+</svg>
