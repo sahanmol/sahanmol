@@ -18,9 +18,9 @@
   <a href="mailto:anmolsah235@gmail.com">email</a>
 </p>
 
-## a small build log
+## A small build log
 
-I'm **Anmol Kumar Sah**, a software developer and computer science student in Patna, India. I'm pursuing a **B.S. in Computer Science & Data Analytics at IIT Patna** (`2025 — 2029` · `9.21 CGPA`).
+I'm **Anmol Kumar Sah**, A software developer and computer science student in Patna, India. I'm pursuing a **B.S. in Computer Science & Data Analytics at IIT Patna** (`2025 — 2029` · `9.21 CGPA`).
 
 I like building full-stack web applications from scratch — clean backend routes, well-modeled databases, and interfaces that stay fast without unnecessary clutter. Most of my time goes into turning rough ideas into working products and learning how systems hold together under the hood.
 
@@ -32,18 +32,18 @@ Right now my focus is around **the MERN stack, REST APIs, databases, Data Struct
 
 ## the workbench
 
-| area | things I actually build with |
+| Area | Things I actually build with |
 | --- | --- |
-| languages | `JavaScript (ES6+)` · `Python` · `SQL` · `HTML5` · `CSS3` |
-| frontend | `React.js` · `Tailwind CSS` · `Bootstrap` · `EJS` · `Vite` |
-| backend & apis | `Node.js` · `Express.js` · `REST APIs` · `JWT Auth` · `Zod` · `Multer` |
-| data & infra | `MongoDB` · `Mongoose` · `Cloudinary` · `Puppeteer` · `Vercel` · `Render` |
+| Languages | `JavaScript (ES6+)` · `Python` · `SQL` · `HTML5` · `CSS3` |
+| Frontend | `React.js` · `Tailwind CSS` · `Bootstrap` · `EJS` · `Vite` |
+| Backend & apis | `Node.js` · `Express.js` · `REST APIs` · `JWT Auth` · `Zod` · `Multer` |
+| Data & infra | `MongoDB` · `Mongoose` · `Cloudinary` · `Puppeteer` · `Vercel` · `Render` |
 
 This is what powers the projects I ship day to day — not a buzzword checklist.
 
-## projects with fingerprints
+## Projects with Fingerprints
 
-### [AI Resume Analyzer](https://github.com/sahanmol?tab=repositories) · full-stack resume evaluation
+### [AI Resume Analyzer](https://github.com/sahanmol?tab=repositories) · Full-stack resume evaluation
 
 <p align="center">
   <img src="project-resume-ai.svg" alt="AI Resume Analyzer pipeline: PDF upload through Multer and pdf-parse, Express API with JWT and Zod, Gemini API scoring, MongoDB storage, and Puppeteer ATS PDF export" width="100%" />
@@ -51,7 +51,7 @@ This is what powers the projects I ship day to day — not a buzzword checklist.
 
 A full-stack MERN application (`React 19`, `Vite`, `Node.js`, `Express 5`, `MongoDB`) that evaluates resumes against target job descriptions via the **Google Gemini API**. It parses uploaded PDFs (`Multer`, `pdf-parse`), generates `0–100` match scores, skill-gap roadmaps, and tailored interview questions, validates responses with `Zod`, and exports clean ATS-friendly PDFs through `Puppeteer` behind `JWT` cookie authentication.
 
-### [Roaver](https://github.com/sahanmol?tab=repositories) · vacation rental platform in MVC
+### [Roaver](https://github.com/sahanmol?tab=repositories) · Vacation rental platform in MVC
 
 <p align="center">
   <img src="project-roaver.svg" alt="Roaver architecture: EJS and Tailwind views routed through Express MVC controllers, MongoDB Atlas listings and reviews, Cloudinary media CDN, and Render deployment" width="100%" />
@@ -59,21 +59,21 @@ A full-stack MERN application (`React 19`, `Vite`, `Node.js`, `Express 5`, `Mong
 
 A full-stack stay & property listing platform built with `Node.js`, `Express.js`, `MongoDB Atlas`, and `EJS` using a structured MVC architecture. Includes signup/login authentication, full property listing CRUD, review and rating workflows, dynamic tax-inclusive pricing, `Cloudinary` image storage, and deployment on `Render`.
 
-## notes & campus work
+## Notes & Campus work
 
 - Selected participant — **Brainwave 2.0** & **HackJNU 4.0** Hackathons
 - **Google Big Code** participant
 - **EDC Campus Ambassador** — entrepreneurship & campus innovation initiatives
 
-## what is on the bench
+## What is on the bench
 
-| thread | direction |
+| Thread | direction |
 | --- | --- |
-| full-stack craft | tighter backend validation, cleaner API design, and faster React builds |
+| Full-stack craft | tighter backend validation, cleaner API design, and faster React builds |
 | cs fundamentals | data structures, algorithms, databases, OS, and networks at IIT Patna |
 | open work | shipping useful web apps and keeping source code readable on GitHub |
 
-## say hello
+## Say hello
 
 If you're building full-stack products, developer tools, or looking for an SDE intern who ships cleanly, feel free to reach out.
 
