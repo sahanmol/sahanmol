@@ -46,7 +46,7 @@ This is what powers the projects I ship day to day — not a buzzword checklist.
 ### [AI Resume Analyzer](https://github.com/sahanmol?tab=repositories) · full-stack resume evaluation
 
 <p align="center">
-  <img src="assets/studio/project-resume-ai.svg" alt="AI Resume Analyzer pipeline: PDF upload through Multer and pdf-parse, Express API with JWT and Zod, Gemini API scoring, MongoDB storage, and Puppeteer ATS PDF export" width="100%" />
+  <img src="project-resume-ai.svg" alt="AI Resume Analyzer pipeline: PDF upload through Multer and pdf-parse, Express API with JWT and Zod, Gemini API scoring, MongoDB storage, and Puppeteer ATS PDF export" width="100%" />
 </p>
 
 A full-stack MERN application (`React 19`, `Vite`, `Node.js`, `Express 5`, `MongoDB`) that evaluates resumes against target job descriptions via the **Google Gemini API**. It parses uploaded PDFs (`Multer`, `pdf-parse`), generates `0–100` match scores, skill-gap roadmaps, and tailored interview questions, validates responses with `Zod`, and exports clean ATS-friendly PDFs through `Puppeteer` behind `JWT` cookie authentication.
@@ -54,7 +54,7 @@ A full-stack MERN application (`React 19`, `Vite`, `Node.js`, `Express 5`, `Mong
 ### [Roaver](https://github.com/sahanmol?tab=repositories) · vacation rental platform in MVC
 
 <p align="center">
-  <img src="assets/studio/project-roaver.svg" alt="Roaver architecture: EJS and Tailwind views routed through Express MVC controllers, MongoDB Atlas listings and reviews, Cloudinary media CDN, and Render deployment" width="100%" />
+  <img src="project-roaver.svg" alt="Roaver architecture: EJS and Tailwind views routed through Express MVC controllers, MongoDB Atlas listings and reviews, Cloudinary media CDN, and Render deployment" width="100%" />
 </p>
 
 A full-stack stay & property listing platform built with `Node.js`, `Express.js`, `MongoDB Atlas`, and `EJS` using a structured MVC architecture. Includes signup/login authentication, full property listing CRUD, review and rating workflows, dynamic tax-inclusive pricing, `Cloudinary` image storage, and deployment on `Render`.
