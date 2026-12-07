@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">AI Resume Analyzer architecture flow</title>
+  <desc id="desc">PDF upload is parsed with Multer and pdf-parse, scored by Gemini API, validated with Zod, persisted in MongoDB, and exported as an ATS PDF with Puppeteer.</desc>
+  <rect width="1200" height="220" rx="16" fill="#18110C" />
+  <text x="42" y="42" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="13" letter-spacing="3">01 / AI RESUME ANALYZER PIPELINE</text>
+
+  <g font-family="ui-monospace, monospace" text-anchor="middle" font-size="14" font-weight="700">
+    <g>
+      <rect x="42" y="82" width="190" height="72" rx="10" fill="#FAF8F4" />
+      <text x="137" y="112" fill="#18110C">PDF UPLOAD</text>
+      <text x="137" y="136" fill="#6B5E53" font-size="11.5" font-weight="400">Multer + pdf-parse</text>
+    </g>
+    <g>
+      <rect x="282" y="82" width="190" height="72" rx="10" fill="#F2EEE6" />
+      <text x="377" y="112" fill="#18110C">EXPRESS 5 API</text>
+      <text x="377" y="136" fill="#6B5E53" font-size="11.5" font-weight="400">JWT + Zod schema</text>
+    </g>
+    <g>
+      <rect x="522" y="82" width="190" height="72" rx="10" fill="#FDE68A" />
+      <text x="617" y="112" fill="#18110C">GEMINI API</text>
+      <text x="617" y="136" fill="#92400E" font-size="11.5" font-weight="400">match score + gaps</text>
+    </g>
+    <g>
+      <rect x="762" y="82" width="190" height="72" rx="10" fill="#F59E0B" />
+      <text x="857" y="112" fill="#18110C">MONGODB</text>
+      <text x="857" y="136" fill="#451A03" font-size="11.5" font-weight="400">reports + history</text>
+    </g>
+    <g>
+      <rect x="1002" y="82" width="156" height="72" rx="10" fill="#FAF8F4" />
+      <text x="1080" y="112" fill="#18110C">ATS PDF</text>
+      <text x="1080" y="136" fill="#6B5E53" font-size="11.5" font-weight="400">Puppeteer export</text>
+    </g>
+  </g>
+
+  <g stroke="#F59E0B" stroke-width="2.5">
+    <path d="M232 118h50M472 118h50M712 118h50M952 118h50" />
+  </g>
+  <g fill="#F59E0B">
+    <circle cx="252" cy="118" r="4">
+      <animate attributeName="cx" values="232;276;232" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="492" cy="118" r="4">
+      <animate attributeName="cx" values="472;516;472" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

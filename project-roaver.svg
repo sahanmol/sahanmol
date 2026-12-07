@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Roaver vacation rental platform architecture</title>
+  <desc id="desc">EJS views route through Express MVC controllers with authentication, MongoDB Atlas listings and reviews, Cloudinary media, and Render deployment.</desc>
+  <rect width="1200" height="220" rx="16" fill="#18110C" />
+  <text x="42" y="42" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="13" letter-spacing="3">02 / ROAVER MVC ARCHITECTURE</text>
+
+  <g font-family="ui-monospace, monospace" text-anchor="middle" font-size="14" font-weight="700">
+    <g>
+      <rect x="42" y="82" width="190" height="72" rx="10" fill="#FAF8F4" />
+      <text x="137" y="112" fill="#18110C">EJS + TAILWIND</text>
+      <text x="137" y="136" fill="#6B5E53" font-size="11.5" font-weight="400">SSR views + forms</text>
+    </g>
+    <g>
+      <rect x="282" y="82" width="190" height="72" rx="10" fill="#F2EEE6" />
+      <text x="377" y="112" fill="#18110C">EXPRESS MVC</text>
+      <text x="377" y="136" fill="#6B5E53" font-size="11.5" font-weight="400">auth + CRUD routes</text>
+    </g>
+    <g>
+      <rect x="522" y="82" width="190" height="72" rx="10" fill="#FDE68A" />
+      <text x="617" y="112" fill="#18110C">MONGODB ATLAS</text>
+      <text x="617" y="136" fill="#92400E" font-size="11.5" font-weight="400">listings + reviews</text>
+    </g>
+    <g>
+      <rect x="762" y="82" width="190" height="72" rx="10" fill="#F59E0B" />
+      <text x="857" y="112" fill="#18110C">CLOUDINARY</text>
+      <text x="857" y="136" fill="#451A03" font-size="11.5" font-weight="400">image storage CDN</text>
+    </g>
+    <g>
+      <rect x="1002" y="82" width="156" height="72" rx="10" fill="#FAF8F4" />
+      <text x="1080" y="112" fill="#18110C">RENDER</text>
+      <text x="1080" y="136" fill="#6B5E53" font-size="11.5" font-weight="400">live web service</text>
+    </g>
+  </g>
+
+  <g stroke="#F59E0B" stroke-width="2.5">
+    <path d="M232 118h50M472 118h50M712 118h50M952 118h50" />
+  </g>
+  <g fill="#F59E0B">
+    <circle cx="732" cy="118" r="4">
+      <animate attributeName="cx" values="712;756;712" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

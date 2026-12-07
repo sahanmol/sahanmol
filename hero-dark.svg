@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Anmol Kumar Sah — full-stack engineering notes</title>
+  <desc id="desc">A dark espresso editorial poster with warm cream index card, amber accents, and Anmol Kumar Sah's name.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FAF8F4" stroke-opacity=".06" />
+    </pattern>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="0" flood-color="#0A0604" flood-opacity=".6" />
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="#18110C" />
+  <rect width="1200" height="360" rx="20" fill="url(#grid)" />
+  <path d="M0 282h1200" stroke="#F59E0B" stroke-width="3" />
+
+  <!-- Left Cream Index Card -->
+  <g filter="url(#shadow)">
+    <rect x="58" y="48" width="516" height="190" rx="14" fill="#FAF8F4" />
+    <path d="M88 84h180M88 101h248M88 118h128" stroke="#6B5E53" stroke-width="4.5" stroke-linecap="round" />
+    <text x="88" y="176" fill="#18110C" font-family="Georgia, serif" font-size="52" font-weight="700">ANMOL</text>
+    <text x="88" y="216" fill="#D97706" font-family="Georgia, serif" font-size="33" font-weight="700">KUMAR SAH</text>
+  </g>
+
+  <!-- Minimal Node Triad Accent (Bottom Right) -->
+  <g fill="none" stroke="#F59E0B" stroke-width="2.5">
+    <path d="M1018 244l62-24 62 24-62 24z" />
+    <circle cx="1018" cy="244" r="6.5" fill="#D97706" stroke="none" />
+    <circle cx="1080" cy="220" r="6.5" fill="#F59E0B" stroke="none" />
+    <circle cx="1142" cy="244" r="6.5" fill="#FAF8F4" stroke="none" />
+    <circle cx="1080" cy="268" r="5" fill="#F59E0B" stroke="none" />
+  </g>
+
+  <!-- Right Editorial Copy -->
+  <text x="646" y="78" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3">BUILD LOG / 001</text>
+  <text x="646" y="122" fill="#FAF8F4" font-family="Georgia, serif" font-size="31">web apps built to hold up.</text>
+  <text x="646" y="164" fill="#D2C9BC" font-family="ui-monospace, monospace" font-size="15">mern · node · apis · data analytics</text>
+  <text x="646" y="218" fill="#FAF8F4" font-family="ui-monospace, monospace" font-size="13">PATNA / IIT PATNA / FULL-STACK</text>
+
+  <g fill="#F59E0B">
+    <circle cx="646" cy="306" r="5">
+      <animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="668" cy="306" r="3" fill="#D97706" />
+    <circle cx="685" cy="306" r="4" fill="#FAF8F4" />
+  </g>
+  <text x="710" y="311" fill="#D2C9BC" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">LEARNING / SHIPPING / ITERATING</text>
+</svg>
