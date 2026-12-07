@@ -69,9 +69,9 @@ A full-stack stay & property listing platform built with `Node.js`, `Express.js`
 
 | Thread | direction |
 | --- | --- |
-| Full-stack craft | tighter backend validation, cleaner API design, and faster React builds |
-| cs fundamentals | data structures, algorithms, databases, OS, and networks at IIT Patna |
-| open work | shipping useful web apps and keeping source code readable on GitHub |
+| Full-stack craft | Tighter backend validation, cleaner API design, and faster React builds |
+| Cs fundamentals | Data structures, algorithms, databases, OS, and networks at IIT Patna |
+| Open work | Shipping useful web apps and keeping source code readable on GitHub |
 
 ## Say hello
 
